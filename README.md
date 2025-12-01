@@ -36,7 +36,7 @@ Located in `ML_ops`, this module implements an algorithmic pricing system:
 
 1.  **Clone the repository**:
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/GowtamPolamarasetti/Option-Pricers.git
     cd Exotic_Option_Pricer
     ```
 
