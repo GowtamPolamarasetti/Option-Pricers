@@ -187,3 +187,11 @@ The XAUUSD data (`XAUUSD_M30_last10years.csv`) and the pre-trained model (`model
 ## Disclaimer
 
 This project is for educational and research purposes only. It is not financial advice and should not be used for live trading decisions without independent verification. All option pricing models involve simplifying assumptions that may not hold in live markets. The ML Ops module contains results that have not been independently validated.
+
+---
+
+## License
+
+© Gowtam Polamarasetti. Do not distribute without written approval from the author
+
+---

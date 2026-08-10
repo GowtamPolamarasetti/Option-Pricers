@@ -71,3 +71,10 @@ A key distinction in this project is the source of the "Fair Value":
 The project uses `XAUUSD_M30_last10years.csv` containing 30-minute OHLCV data for Gold.
 
 
+---
+
+## License
+
+© Gowtam Polamarasetti. Do not distribute without written approval from the author
+
+---
