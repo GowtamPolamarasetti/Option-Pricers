@@ -49,3 +49,14 @@ tensorboard/
 
 config_local.py
 secrets.py
+
+# Internal / Scratch files not for public release
+TECHNICAL_DEEP_DIVE.md
+src_analysis.txt
+all_code_compiled.txt
+AUDIT_LOG.md
+
+# Local test scripts and notebooks
+test*.py
+tests.ipynb
+fd_check.ipynb

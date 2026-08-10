@@ -37,12 +37,23 @@ class AttentionLayer(Layer):
         return config
 
 def load_model_safe(path):
+    """
+    Load a Keras model with the custom AttentionLayer registered.
+
+    Raises RuntimeError if the model cannot be loaded, rather than returning
+    None — which would cause a confusing AttributeError downstream when
+    model.predict() is called on a None object.
+    """
     try:
         model = keras.models.load_model(
             path,
             custom_objects={'AttentionLayer': AttentionLayer}
         )
+        print("Model loaded successfully.")
         return model
     except Exception as e:
-        print(f"Error loading model: {e}")
-        return None
+        raise RuntimeError(
+            f"Failed to load model from '{path}'. "
+            f"Ensure the file exists and is a valid Keras model.\n"
+            f"Original error: {e}"
+        )
